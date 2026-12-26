@@ -1,0 +1,13 @@
+ẢNH ĐẠI DIỆN PORTFOLIO
+
+Để thay chữ TH. bằng ảnh của bạn:
+1. Đặt ảnh chân dung vào chính thư mục assets này.
+2. Đổi tên chính xác thành: avatar.jpg
+3. Không cần sửa HTML hoặc CSS.
+4. Tải lại website trên trình duyệt (Ctrl + F5).
+
+Khuyến nghị: ảnh vuông (1:1), JPG/JPEG, khuôn mặt ở giữa khung hình.
+Ảnh sẽ tự hiển thị dạng hình tròn ở thanh điều hướng trên cả 3 trang.
+
+Nếu ảnh của bạn là PNG, hãy đổi tên tham chiếu trong cả 3 file HTML từ avatar.jpg thành avatar.png,
+hoặc chuyển ảnh sang JPG trước khi đặt vào đây.
